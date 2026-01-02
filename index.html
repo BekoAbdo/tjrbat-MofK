@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MofK | Student Marketplace</title>
+  <link rel="stylesheet" href="hamburger.css">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="footer.css">
+
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo-section">
+        <div class="logo-circle">
+          <span class="brand-text">M<span>of</span>K</span>
+        </div>
+        <div class="tagline-box">
+          <p class="tagline">By Students, For Students</p>
+        </div>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#">Home</a></li>
+        <li><a href="products.html">Marketplace</a></li>
+        <li><a href="who we are.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="laws.html">Contract</a></li>
+      </ul>
+
+      <div class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+
+
+  <section class="hero">
+    <div class="hero-content">
+    
+      <h1>The Premier Student Marketplace</h1>
+      <p>
+        Empowering the student community by providing a dedicated platform to trade, share, and grow.
+        Whether you're looking for academic essentials or want to launch your own small business,
+        <strong>MofK</strong> is built for your success.
+      </p>
+      <div class="cta-buttons">
+        <a href="products.html" class="btn btn-shop">Shop Now</a>
+        <a href="contact.html" class="btn btn-sell">List Your Product</a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <div class="promo-container">
+    <div class="dynamic-card">
+      <div class="promo-tag">HOT DEAl</div>
+
+      <div class="graphic-side">
+        <div class="rays"></div>
+        <div class="discount-circle">
+          <span class="percent">50%</span>
+          <span class="label">OFF</span>
+        </div>
+      </div>
+
+      <div class="text-side">
+        <h2>Join the <br> Student Hub</h2>
+        <p>The smartest way to trade and grow within your campus. Your future starts here.</p>
+
+        <div class="btn-wrapper">
+          <a href="#" class="btn btn-white"
+            style="border-bottom: 2px solid #74c69d; box-shadow: 1px 3px 10px #74c69d;">Get Started Now</a>
+          <a href="#" class="btn btn-outline">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <section class="why-us">
+    <h2 class="section-title">Why MofK?</h2>
+    <div class="features-grid">
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-comments"></i></div>
+        <h3>Direct Chat</h3>
+        <p>No middlemen. Talk directly to the seller, negotiate prices, and get real-time answers for every product.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-truck-fast"></i></div>
+        <h3>Campus Delivery</h3>
+        <p>Fast and reliable delivery within your campus. We ensure your orders reach you safely and on time.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-tags"></i></div>
+        <h3>Student Prices</h3>
+        <p>Exclusive rates designed for student budgets. High-quality products at prices you can actually afford.</p>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <section class="reviews-section">
+    <h2 style="margin-bottom: 30px; color: var(--main);">Community Reviews</h2>
+    <div class="slider-box">
+      <div class="slider-track" id="slider">
+        <div class="slide"><i class="fas fa-user-tie user-icon"></i>
+          <h4>Ali Ahmed</h4>
+          <h5 style="color: var(--main); font-style: italic; ">medical students</h5>
+          <p>"MofK is the best platform for students. Direct and fast!"</p>
+        </div>
+        <div class="slide"><i class="fas fa-user-graduate user-icon"></i>
+          <h4>Sarah M.</h4>
+          <h5 style="color: var(--main); font-style: italic; ">medical students</h5>
+          <p>"I found my medical books easily here. Great experience."</p>
+        </div>
+        <div class="slide"><i class="fas fa-user user-icon"></i>
+          <h4>John Doe</h4>
+          <h5 style="color: var(--main); font-style: italic; ">medical students</h5>
+          <p>"Highly professional and very useful for campus life."</p>
+        </div>
+      </div>
+    </div>
+    <div class="dots">
+      <div class="dot active" onclick="go(0)"></div>
+      <div class="dot" onclick="go(1)"></div>
+      <div class="dot" onclick="go(2)"></div>
+    </div>
+  </section>
+
+
+
+
+  <footer class="mofk-footer">
+    <div class="footer-wrap">
+        
+        <div class="footer-col brand-col">
+            <div class="footer-logo-circle">
+                <div class="brand-name">M<span>of</span>K</div>
+            </div>
+            <p class="brand-tagline">By Students, For Students</p>
+            <p class="brand-about">The most trusted student-to-student marketplace. Built to empower our academic community.</p>
+        </div>
+
+        <div class="footer-col disclaimer-col">
+            <h4>Legal Disclaimer</h4>
+            <div class="disclaimer-card">
+                <i class="fas fa-shield-alt"></i>
+                <p>MofK is an independent student initiative. <strong>This platform is not affiliated with, endorsed by, or officially connected to the university.</strong> We operate as a separate entity for the benefit of the student body.</p>
+            </div>
+        </div>
+
+        <div class="footer-col social-col">
+            <h4>Connect With Us</h4>
+            <div class="social-grid">
+                <a href="#" class="social-icon fb"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon ig"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon tg"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#" class="social-icon wa"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 MofK Platform. All Rights Reserved. Independent Student Project.</p>
+    </div>
+</footer>
+  <script src="hamburger.js">
+  </script>
+  <script src="index.js"></script>
+</body>
+
+</html>

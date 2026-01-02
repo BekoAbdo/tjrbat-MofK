@@ -1,0 +1,283 @@
+    :root {
+      --deep-forest: #1b4332;
+      --academic-green: #2d6a4f;
+      --mint-accent: #74c69d;
+      --pure-white: #ffffff;
+      --soft-gray: #f8f9f8;
+      --luxury-glow: rgba(116, 198, 157, 0.4);
+      --neutral-gray: #86868b;
+      --soft-bg: #f9fbf9;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--pure-white);
+      color: var(--deep-forest);
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+
+ 
+
+    body {
+      background-color: var(--pure-white);
+      color: var(--deep-forest);
+      line-height: 1.7;
+    }
+
+
+    /* --- Our Identity Section --- */
+    .identity-section {
+      padding: 10px 10%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap:80px;
+      align-items: center;
+    }
+
+    .identity-content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      letter-spacing: -1px;
+    }
+
+    .identity-content p {
+      font-size: 1.1rem;
+      color: var(--neutral-gray);
+      margin-bottom: 20px;
+    }
+
+    /* --- Pillars Section (Trust, Ease, Fellowship) --- */
+    .pillars {
+      background: linear-gradient(var(--academic-green),var(--deep-forest));
+      color: white;
+      padding: 100px 10%;
+      text-align: center;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      margin-top: 60px;
+    }
+
+    .pillar-card {
+      padding: 40px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      transition: 0.4s;
+    }
+
+    .pillar-card:hover {
+      background: rgba(255, 255, 255, 0.05);
+      transform: translateY(-10px);
+    }
+
+    .pillar-card i {
+      font-size: 2.5rem;
+      color: var(--mint-accent);
+      margin-bottom: 20px;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+    }
+
+    /* --- Student-Centric Message --- */
+    .message-box {
+      padding: 100px 10%;
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .quote-icon {
+      font-size: 3rem;
+      color: var(--mint-accent);
+      opacity: 0.3;
+      margin-bottom: 20px;
+    }
+
+    .message-box h2 {
+      font-size: 2.2rem;
+      font-style: italic;
+      font-weight: 400;
+      color: var(--academic-green);
+    }
+
+
+
+    @media (max-width: 768px) {
+
+      .identity-section {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+
+    /* --- Scroll Progress Bar --- */
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 5px;
+      background: linear-gradient(to right, var(--academic-green), var(--mint-accent));
+      z-index: 1000;
+      width: 0%;
+    }
+
+    /* --- Hero Section --- */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: radial-gradient(circle at center, #ffffff 0%, #f1f7f4 100%);
+      position: relative;
+    }
+
+    .floating-logo {
+      width: 130px;
+      height: 130px;
+      background: white;
+      border: 3px solid var(--deep-forest);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      font-weight: 800;
+      box-shadow: 0 15px 35px var(--luxury-glow);
+      animation: float 5s ease-in-out infinite;
+      margin-bottom: 30px;
+      z-index: 10;
+    }
+
+    .floating-logo span {
+      color: var(--mint-accent);
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(0deg);
+      }
+
+      50% {
+        transform: translateY(-20px) rotate(5deg);
+      }
+    }
+
+    .hero h1 {
+      font-size: clamp(3.4rem, 8vw, 6.5rem);
+      font-weight: 800;
+      line-height: 0.9;
+      letter-spacing: -4px;
+      margin-bottom: 20px;
+    }
+
+    .highlight-gradient {
+      background: linear-gradient(to right, var(--academic-green), var(--mint-accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+
+    /* --- CTA Section --- */
+    .cta-box {
+      background: white;
+      padding: 20px 10%;
+      text-align: center;
+      color: #74c69d;
+      border-radius: 80px 80px 0 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-box h3 {
+      font-size: 3.5rem;
+      margin-bottom: 40px;
+    }
+
+    .btn-wrapper {
+      position: relative;
+      display: inline-block;
+    }
+
+    .btn-main {
+      padding: 25px 70px;
+      font-size: 1.3rem;
+      font-weight: 800;
+      background: var(--deep-forest);
+      color: white;
+      border: none;
+      border-radius: 100px;
+      cursor: pointer;
+      transition: 0.4s;
+      z-index: 5;
+      position: relative;
+    }
+
+    .btn-main:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 40px var(--mint-accent);
+      letter-spacing: 2px;
+    }
+
+    .btn-aura {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 140%;
+      height: 140%;
+      background: var(--mint-accent);
+      filter: blur(50px);
+
+      transform: translate(-50%, -50%);
+      opacity: 0.3;
+      animation: pulse 4s infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 0.2;
+      }
+
+      50% {
+        opacity: 0.5;
+      }
+    }
+
+    /* --- The Oath (Sacred Bond) --- */
+    .sacred-oath {
+      padding: 100px 15%;
+      background: var(--pure-white);
+      text-align: center;
+    }
+
+    .sacred-oath h2 {
+      color: var(--academic-green);
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      font-weight: 200;
+    }
+
+    .sacred-oath p {
+      font-size: 1.4rem;
+      font-style: italic;
+      line-height: 2;
+      color: var(--deep-forest);
+    }

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MofK | Global Student Marketplace</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hamburger.css">
+<link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="products.css">
+</head>
+<body>
+
+
+
+
+
+
+
+  
+      <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo-section">
+        <div class="logo-circle">
+          <span class="brand-text">M<span>of</span>K</span>
+        </div>
+        <div class="tagline-box">
+          <p class="tagline">By Students, For Students</p>
+        </div>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Marketplace</a></li>
+        <li><a href="who we are.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="laws.html">Contract</a></li>
+      </ul>
+
+      <div class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+
+
+
+
+
+
+
+
+<header class="mofk-hero">
+    <div class="main-logo-circle">
+        M<span>of</span>K
+    </div>
+
+
+    <div class="trust-icons-container">
+        <div class="t-icon-box">
+            <i class="fas fa-check-circle"></i>
+            <span>Trust</span>
+        </div>
+        <div class="t-icon-box">
+            <i class="fas fa-bolt"></i>
+            <span>Easy</span>
+        </div>
+        <div class="t-icon-box">
+            <i class="fas fa-tag"></i>
+            <span>Best Price</span>
+        </div>
+        <div class="t-icon-box">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Everywhere</span>
+        </div>
+    </div>
+</header>
+
+
+
+
+
+
+
+
+    <div class="filter-wrapper">
+        <div class="filter-grid">
+            
+            <div class="f-group">
+                <label>Search</label>
+                <input type="text" id="searchInput" class="f-input" placeholder="MacBook, Nike, IELTS Course...">
+            </div>
+
+            <div class="f-group">
+                <label>Department</label>
+                <select id="catFilter" class="f-input">
+                    <option value="all">All Departments</option>
+                    <option value="Electronics">Electronics & Gadgets</option>
+                    <option value="Courses">Courses & Training</option>
+                    <option value="Clothing">Fashion & Clothing</option>
+                    <option value="Shoes">Shoes & Sneakers</option>
+                    <option value="Accessories">Accessories</option>
+                    <option value="Medical">Medical Supplies</option>
+                    <option value="Books">Books & References</option>
+                </select>
+            </div>
+
+            <div class="f-group">
+                <label>Brand</label>
+                <select id="brandFilter" class="f-input">
+                    <option value="all">All Brands</option>
+                    <option value="Apple">Apple</option>
+                    <option value="Samsung">Samsung</option>
+                    <option value="Nike">Nike</option>
+                    <option value="Adidas">Adidas</option>
+                    <option value="Udemy">Udemy / Coursera</option>
+                    <option value="Zara">Zara</option>
+                    <option value="Littmann">Littmann</option>
+                    <option value="Other">Other / Local</option>
+                </select>
+            </div>
+
+            <div class="f-group">
+                <label>Location</label>
+                <select id="locFilter" class="f-input">
+                    <option value="all">All Locations</option>
+                    
+                    <optgroup label="International">
+                        <option value="Egypt">Egypt</option>
+                        <option value="Saudi Arabia">Saudi Arabia</option>
+                        <option value="UAE">UAE</option>
+                        <option value="Kenya">Kenya</option>
+                        <option value="Uganda">Uganda</option>
+                        <option value="Ethiopia">Ethiopia</option>
+                        <option value="Libya">Libya</option>
+                    </optgroup>
+
+                    <optgroup label="Sudan States">
+                        <option value="Khartoum">Khartoum</option>
+                        <option value="Gezira">Gezira</option>
+                        <option value="Red Sea">Red Sea</option>
+                        <option value="River Nile">River Nile</option>
+                        <option value="Northern">Northern State</option>
+                        <option value="Kassala">Kassala</option>
+                        <option value="Gedaref">Gedaref</option>
+                        <option value="Sennar">Sennar</option>
+                        <option value="White Nile">White Nile</option>
+                        <option value="Blue Nile">Blue Nile</option>
+                        <option value="North Kordofan">North Kordofan</option>
+                        <option value="South Kordofan">South Kordofan</option>
+                        <option value="West Kordofan">West Kordofan</option>
+                        <option value="North Darfur">North Darfur</option>
+                        <option value="West Darfur">West Darfur</option>
+                        <option value="Central Darfur">Central Darfur</option>
+                        <option value="East Darfur">East Darfur</option>
+                        <option value="South Darfur">South Darfur</option>
+                    </optgroup>
+                </select>
+            </div>
+
+            <div class="f-group">
+                <label>Price Range</label>
+                <div class="price-inputs">
+                    <input type="number" id="minPrice" class="f-input" placeholder="Min">
+                    <input type="number" id="maxPrice" class="f-input" placeholder="Max">
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <main id="products-grid" class="products-container">
+        </main>
+
+
+
+  <footer class="mofk-footer">
+    <div class="footer-wrap">
+        
+        <div class="footer-col brand-col">
+            <div class="footer-logo-circle">
+                <div class="brand-name">M<span>of</span>K</div>
+            </div>
+            <p class="brand-tagline">By Students, For Students</p>
+            <p class="brand-about">The most trusted student-to-student marketplace. Built to empower our academic community.</p>
+        </div>
+
+        <div class="footer-col disclaimer-col">
+            <h4>Legal Disclaimer</h4>
+            <div class="disclaimer-card">
+                <i class="fas fa-shield-alt"></i>
+                <p>MofK is an independent student initiative. <strong>This platform is not affiliated with, endorsed by, or officially connected to the university.</strong> We operate as a separate entity for the benefit of the student body.</p>
+            </div>
+        </div>
+
+        <div class="footer-col social-col">
+            <h4>Connect With Us</h4>
+            <div class="social-grid">
+                <a href="#" class="social-icon fb"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon ig"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon tg"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#" class="social-icon wa"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 MofK Platform. All Rights Reserved. Independent Student Project.</p>
+    </div>
+</footer>
+        <script src="hamburger.js"></script>
+    <script src="products.js">
+       
+    </script>
+</body>
+</html>
